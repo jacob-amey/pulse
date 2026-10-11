@@ -1,0 +1,16 @@
+Building for production...
+[7 / 23] HardwareBridge
+[13 / 27] HardwareBridge
+[18 / 30] PulseCore
+[27 / 30] Pulse-product
+[30 / 33] Pulse-product
+[31 / 33] Pulse-product
+[34 / 39] Pulse-product
+[36 / 39] Pulse-product
+[38 / 39] Pulse-product
+Build complete! (22.10 sec)
+<workspace>/outputs/Pulse.app: replacing existing signature
+<workspace>/outputs/Pulse.app: valid on disk
+<workspace>/outputs/Pulse.app: satisfies its Designated Requirement
+<workspace>/outputs/Pulse.app
+created: <workspace>/outputs/Pulse-1.0.0.dmghdiutil: WARNING: 'hdiutil create -volname -format ...' is deprecated. Please use 'diskutil image create from/blank --volumeName --format ...' instead.

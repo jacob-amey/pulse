@@ -1,0 +1,19 @@
+{
+  "CSVRows": 125043,
+  "CPUValues": 1213,
+  "firstCPU": {
+    "metric_id": "cpu.utilization",
+    "name": "CPU utilization",
+    "timestamp": "2026-10-10T00:29:18Z",
+    "mean_value": "48.8503937007874",
+    "unit": "%",
+    "minimum": "48.8503937007874",
+    "maximum": "48.8503937007874",
+    "covered_seconds": "0.0",
+    "segment": "1",
+    "source": "Mach host_processor_info",
+    "derived": "true"
+  },
+  "windowSeconds": 86400,
+  "passed": true
+}

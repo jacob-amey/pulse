@@ -1,0 +1,132 @@
+Building for debugging...
+[Using on-disk description]
+[5 / 31] HardwareBridge
+[7 / 41]
+[16 / 41] HardwareBridge
+[17 / 41] PulseCore
+[23 / 42] PulseProbe-product
+[25 / 44] PulseCore
+[25 / 44] Pulse-product
+[37 / 64] PulseProbe-product
+[40 / 64] Pulse
+[43 / 64] Pulse
+[45 / 64] Pulse
+[47 / 64] Pulse
+[47 / 64]
+[49 / 62] PulseCoreTests-product
+[52 / 66] PulseProbe-product
+[53 / 67] Pulse
+[58 / 72] Pulse-product
+[58 / 72] PulseCoreTests-product
+[60 / 72] Pulse
+[60 / 72] PulseCoreTests-product
+[64 / 75] Pulse-product
+[66 / 77] Pulse-product
+[68 / 77] Pulse
+[70 / 75] PulsePresentationTests-product
+[74 / 79] PulsePresentationTests-product
+[80 / 84] PulsePresentationTests-product
+Build complete! (5.80 sec)
+Test Suite 'All tests' started at 2026-10-11 16:42:12.302.
+Test Suite 'PulsePresentationTests.xctest' started at 2026-10-11 16:42:12.304.
+Test Suite 'AccessibleHistoryTests' started at 2026-10-11 16:42:12.304.
+Test Case '-[PulsePresentationTests.AccessibleHistoryTests testChartDescriptorPreservesGapsExtremaUnitsAndTime]' started.
+Test Case '-[PulsePresentationTests.AccessibleHistoryTests testChartDescriptorPreservesGapsExtremaUnitsAndTime]' passed (0.005 seconds).
+Test Case '-[PulsePresentationTests.AccessibleHistoryTests testEmptyDescriptorDoesNotAnnounceAZeroReading]' started.
+Test Case '-[PulsePresentationTests.AccessibleHistoryTests testEmptyDescriptorDoesNotAnnounceAZeroReading]' passed (0.000 seconds).
+Test Suite 'AccessibleHistoryTests' passed at 2026-10-11 16:42:12.310.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.006 (0.006) seconds
+Test Suite 'MenuLayoutTests' started at 2026-10-11 16:42:12.310.
+Test Case '-[PulsePresentationTests.MenuLayoutTests testDecimalsMultiplePinsUnitsAndUnavailablePresentation]' started.
+Test Case '-[PulsePresentationTests.MenuLayoutTests testDecimalsMultiplePinsUnitsAndUnavailablePresentation]' passed (0.046 seconds).
+Test Case '-[PulsePresentationTests.MenuLayoutTests testPercentageCanvasDoesNotResizeOrClip]' started.
+Test Case '-[PulsePresentationTests.MenuLayoutTests testPercentageCanvasDoesNotResizeOrClip]' passed (0.001 seconds).
+Test Suite 'MenuLayoutTests' passed at 2026-10-11 16:42:12.357.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.047 (0.047) seconds
+Test Suite 'PulsePresentationTests.xctest' passed at 2026-10-11 16:42:12.357.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.052 (0.053) seconds
+Test Suite 'All tests' passed at 2026-10-11 16:42:12.357.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.052 (0.055) seconds
+Test Suite 'All tests' started at 2026-10-11 16:42:12.486.
+Test Suite 'PulseCoreTests.xctest' started at 2026-10-11 16:42:12.487.
+Test Suite 'HardwareTests' started at 2026-10-11 16:42:12.487.
+Test Case '-[PulseCoreTests.HardwareTests testCurrentMacWakeRecoveryAndNormalizedCPU]' started.
+Test Case '-[PulseCoreTests.HardwareTests testCurrentMacWakeRecoveryAndNormalizedCPU]' passed (7.298 seconds).
+Test Suite 'HardwareTests' passed at 2026-10-11 16:42:19.784.
+	 Executed 1 test, with 0 failures (0 unexpected) in 7.298 (7.298) seconds
+Test Suite 'ImprovementTests' started at 2026-10-11 16:42:19.785.
+Test Case '-[PulseCoreTests.ImprovementTests testCapabilityCacheIsBoundedAcrossDeviceChurn]' started.
+Test Case '-[PulseCoreTests.ImprovementTests testCapabilityCacheIsBoundedAcrossDeviceChurn]' passed (0.007 seconds).
+Test Case '-[PulseCoreTests.ImprovementTests testConfigurationRecoveryOrderingAndPersistence]' started.
+Test Case '-[PulseCoreTests.ImprovementTests testConfigurationRecoveryOrderingAndPersistence]' passed (0.000 seconds).
+Test Case '-[PulseCoreTests.ImprovementTests testCurrentFormattingExcludesUnavailableAndStaleButPreservesZero]' started.
+Test Case '-[PulseCoreTests.ImprovementTests testCurrentFormattingExcludesUnavailableAndStaleButPreservesZero]' passed (0.000 seconds).
+Test Case '-[PulseCoreTests.ImprovementTests testDeadlineDoesNotAccumulateCollectionTimeOrCatchUpBursts]' started.
+Test Case '-[PulseCoreTests.ImprovementTests testDeadlineDoesNotAccumulateCollectionTimeOrCatchUpBursts]' passed (0.000 seconds).
+Test Case '-[PulseCoreTests.ImprovementTests testDiscoveryCacheIsBoundToHardwareAndBuildAndDoesNotMakeValuesLive]' started.
+Test Case '-[PulseCoreTests.ImprovementTests testDiscoveryCacheIsBoundToHardwareAndBuildAndDoesNotMakeValuesLive]' passed (0.001 seconds).
+Test Case '-[PulseCoreTests.ImprovementTests testDiscoveryRequiresDistinctValidSamplesAndPreservesZero]' started.
+Test Case '-[PulseCoreTests.ImprovementTests testDiscoveryRequiresDistinctValidSamplesAndPreservesZero]' passed (0.000 seconds).
+Test Case '-[PulseCoreTests.ImprovementTests testFormattingHandlesIntegerBoundariesAndConvertedOverflow]' started.
+Test Case '-[PulseCoreTests.ImprovementTests testFormattingHandlesIntegerBoundariesAndConvertedOverflow]' passed (0.002 seconds).
+Test Case '-[PulseCoreTests.ImprovementTests testHistoryMeanStaysWithinMeasuredEnvelopeAcrossBinAndFlushBoundaries]' started.
+Test Case '-[PulseCoreTests.ImprovementTests testHistoryMeanStaysWithinMeasuredEnvelopeAcrossBinAndFlushBoundaries]' passed (0.011 seconds).
+Test Case '-[PulseCoreTests.ImprovementTests testInsightsSustainHysteresisSystemProtectionAndIdentity]' started.
+Test Case '-[PulseCoreTests.ImprovementTests testInsightsSustainHysteresisSystemProtectionAndIdentity]' passed (0.000 seconds).
+Test Case '-[PulseCoreTests.ImprovementTests testOneMissingSensorDoesNotCreateGapsInOtherSensors]' started.
+Test Case '-[PulseCoreTests.ImprovementTests testOneMissingSensorDoesNotCreateGapsInOtherSensors]' passed (0.004 seconds).
+Test Case '-[PulseCoreTests.ImprovementTests testPendingHistoryVisibleWithoutFlushAndSlowProviderGap]' started.
+Test Case '-[PulseCoreTests.ImprovementTests testPendingHistoryVisibleWithoutFlushAndSlowProviderGap]' passed (0.004 seconds).
+Test Case '-[PulseCoreTests.ImprovementTests testProcessShareRequiresPhysicalFootprintAndVerifiedDenominator]' started.
+Test Case '-[PulseCoreTests.ImprovementTests testProcessShareRequiresPhysicalFootprintAndVerifiedDenominator]' passed (0.000 seconds).
+Test Case '-[PulseCoreTests.ImprovementTests testRearrangingSkipsUnsupportedSlotsAndKeepsSavedItems]' started.
+Test Case '-[PulseCoreTests.ImprovementTests testRearrangingSkipsUnsupportedSlotsAndKeepsSavedItems]' passed (0.000 seconds).
+Test Suite 'ImprovementTests' passed at 2026-10-11 16:42:19.818.
+	 Executed 13 tests, with 0 failures (0 unexpected) in 0.033 (0.034) seconds
+Test Suite 'PulseTests' started at 2026-10-11 16:42:19.818.
+Test Case '-[PulseCoreTests.PulseTests testAPFSParserKeepsSharedPoolSeparate]' started.
+Test Case '-[PulseCoreTests.PulseTests testAPFSParserKeepsSharedPoolSeparate]' passed (0.000 seconds).
+Test Case '-[PulseCoreTests.PulseTests testAvailabilityAndFreshness]' started.
+Test Case '-[PulseCoreTests.PulseTests testAvailabilityAndFreshness]' passed (0.000 seconds).
+Test Case '-[PulseCoreTests.PulseTests testDamagedPersistenceRecovery]' started.
+Test Case '-[PulseCoreTests.PulseTests testDamagedPersistenceRecovery]' passed (0.004 seconds).
+Test Case '-[PulseCoreTests.PulseTests testEnergyExcludesGapsAndInvalidValues]' started.
+Test Case '-[PulseCoreTests.PulseTests testEnergyExcludesGapsAndInvalidValues]' passed (0.000 seconds).
+Test Case '-[PulseCoreTests.PulseTests testFrequencyRejectsUnknownActiveStates]' started.
+Test Case '-[PulseCoreTests.PulseTests testFrequencyRejectsUnknownActiveStates]' passed (0.000 seconds).
+Test Case '-[PulseCoreTests.PulseTests testHistoryDownsamplingRetentionAndExtrema]' started.
+Test Case '-[PulseCoreTests.PulseTests testHistoryDownsamplingRetentionAndExtrema]' passed (0.010 seconds).
+Test Case '-[PulseCoreTests.PulseTests testHistoryPersistenceAndExports]' started.
+Test Case '-[PulseCoreTests.PulseTests testHistoryPersistenceAndExports]' passed (0.011 seconds).
+Test Case '-[PulseCoreTests.PulseTests testIsolatedSamplesSurviveCompactionAndLegacyRecovery]' started.
+Test Case '-[PulseCoreTests.PulseTests testIsolatedSamplesSurviveCompactionAndLegacyRecovery]' passed (0.008 seconds).
+Test Case '-[PulseCoreTests.PulseTests testMeasuredRatesAndFirstSample]' started.
+Test Case '-[PulseCoreTests.PulseTests testMeasuredRatesAndFirstSample]' passed (0.000 seconds).
+Test Case '-[PulseCoreTests.PulseTests testMissingSamplesPreserveGap]' started.
+Test Case '-[PulseCoreTests.PulseTests testMissingSamplesPreserveGap]' passed (0.003 seconds).
+Test Case '-[PulseCoreTests.PulseTests testNVMeFullWidthLittleEndian]' started.
+Test Case '-[PulseCoreTests.PulseTests testNVMeFullWidthLittleEndian]' passed (0.000 seconds).
+Test Case '-[PulseCoreTests.PulseTests testResetsSleepGapsAndIdentity]' started.
+Test Case '-[PulseCoreTests.PulseTests testResetsSleepGapsAndIdentity]' passed (0.000 seconds).
+Test Case '-[PulseCoreTests.PulseTests testSMCDecodingSignedFloatFanAndZero]' started.
+Test Case '-[PulseCoreTests.PulseTests testSMCDecodingSignedFloatFanAndZero]' passed (0.000 seconds).
+Test Case '-[PulseCoreTests.PulseTests testTemperatureAndRateUnits]' started.
+Test Case '-[PulseCoreTests.PulseTests testTemperatureAndRateUnits]' passed (0.000 seconds).
+Test Case '-[PulseCoreTests.PulseTests testWeightedStatistics]' started.
+Test Case '-[PulseCoreTests.PulseTests testWeightedStatistics]' passed (0.000 seconds).
+Test Case '-[PulseCoreTests.PulseTests testZeroCounterIsValid]' started.
+Test Case '-[PulseCoreTests.PulseTests testZeroCounterIsValid]' passed (0.000 seconds).
+Test Suite 'PulseTests' passed at 2026-10-11 16:42:19.858.
+	 Executed 16 tests, with 0 failures (0 unexpected) in 0.038 (0.039) seconds
+Test Suite 'PulseCoreTests.xctest' passed at 2026-10-11 16:42:19.858.
+	 Executed 30 tests, with 0 failures (0 unexpected) in 7.368 (7.371) seconds
+Test Suite 'All tests' passed at 2026-10-11 16:42:19.858.
+	 Executed 30 tests, with 0 failures (0 unexpected) in 7.368 (7.372) seconds
+􀟈  Test run started.
+􀄵  Testing Library Version: 2084
+􀄵  Target Platform: arm64e-apple-macos14.0
+􁁛  Test run with 0 tests in 0 suites passed after 0.001 seconds.
+􀟈  Test run started.
+􀄵  Testing Library Version: 2084
+􀄵  Target Platform: arm64e-apple-macos14.0
+􁁛  Test run with 0 tests in 0 suites passed after 0.001 seconds.

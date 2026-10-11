@@ -1,0 +1,30 @@
+# Build 3 direct acceptance observations
+
+Exact DMG-extracted executable e9c8ea75ad5e714620618071c779d9b58cb6e2aeabb4343a623eea0d42a70997, normal packaged copy PID 9599. Interactive desktop session; temporary display/idle assertion scoped to that PID.
+
+- Overview: actual light screenshot captured; all eight default cards visible at 1180×830, real changing readings, native sidebar and toolbar, stable alignment and no repeated Live labels.
+- Memory: actual screenshot captured; summary grid, stable 0–32 GB scale, bounded 5-minute chart/coverage/extrema and native favorite Toggle with named on/off state. Installed RAM percentages e.g. 1.92 GB / 32 GiB ≈6.0%; names/PIDs/values align. AX hierarchy exposes native roles.
+- Measurements run in settled 180-second Overview, Memory and closed-window modes under the same configuration as build 2. Fifteen-minute concurrent stability observer started before those modes. Measurements are single observations, not calibrated energy tests.
+- Recorded Samples: expanded native table, timestamps/units/extrema visible; actual clicked row and Down selected next row, confirmed in accessibility tree. Favorite on/off and restore tested. Scroll position held during updates.
+- Pause/resume: Command-Shift-P toggles; expired current values became em dash with Stale, graph remained historical and reset/recovered. A deliberate pause creates genuine missing coverage.
+- Customize: Command-J opened sheet, Move GPU earlier reordered ahead of CPU; Fans switch off removed Fans from Overview; supported Memory used pinned in native picker, Pin changed to Unpin; Escape closed both sheets. Seven visible blocks with GPU first verified.
+- Settings: native window via Command-comma; Dark, Fahrenheit and bits/second selected and visible in dashboard. Native controls and numeric alignment inspected.
+- Accessibility display: original Reduce Motion/Transparency both off. Temporarily enabled both, verified readable dark chart and opaque timestamp/value inspection label, restored both off. Keyboard navigation original off, enabled temporarily for keyboard tests; restored off in the build-4 session and confirmed. VoiceOver was enabled temporarily and restored off; audible speech and audio-graph navigation were not verified. Native descriptor tests and accessibility role/label inspection are verified.
+- Processes: search Pulse returned its actual PID; Memory column sorted ascending/descending, visible arrow. Native row click plus Down selected next process; selection retained while list changed and scrolled. About 950 readable processes with aligned units/denominators and resident fallback labels.
+- All Sensors: Favorites filter showed CPU utilization and Used memory. Selected CPU and opened details; 24-hour window showed partial 11.3-hour coverage. Native CSV and JSON Save succeeded with inline confirmation and actual files. Export revealed older compacted singleton zero-duration mean incorrectly zero; fixed and regression tested for build 4. Fresh values/real zero remain distinct from stale.
+- Build 3 normal Command-Q shut down; lifecycle log recorded checkpoint and process gone. New build 4 includes solely that history repair and metadata bump; native UI implementation unchanged.
+
+## Build 4 affected-path and final checks
+
+Exact DMG-extracted executable fea38362076657f9677ba3c3009d7d8a9db012086af89d28320de98648a91fd7, normal outside-checkout PID 13044, parent launchd.
+
+- Initial Collecting changed to real readings. Actual native About reports Pulse Version 1.0.0 (4) with icon and attribution.
+- Persisted modified GPU-first/Fans-hidden layout, CPU+Memory pins and Dark/Fahrenheit/bits settings were inspected after relaunch. Native Restore Default Arrangement and Restore Default Menu Bar returned eight blocks and CPU only. Celsius, bytes, Light and original favorites restored; interval remains 0.5 seconds and economical background on.
+- Native launch-at-login registered, then unregistered and restored off. No reboot/login was forced. Diagnostics Save succeeded. Clear History confirmation cancelled to preserve real data.
+- Final 24-hour CPU-category CSV and JSON saved via native panels, with inline successful messages and actual files. CSV contained 1,213 CPU utilization bins (125,043 rows across the category); the first legacy singleton is correctly 48.8503937007874%, min=max, covered time zero. JSON matches exactly, window 86,400 seconds; source units retained. This verifies the affected build-4 repair on actual historical data.
+- CPU, GPU, Storage, Network, Thermals & Fans, and Power & Battery opened, real changing values and truthful source explanations inspected. The CPU-temperature average occasionally became Stale and later recovered; it was masked rather than retained as current. Actual fan zero is displayed as a valid reading on this two-fan Mac.
+- Process view entered Collecting, then populated approximately 922 readable processes. CPU samples appeared after the initial delta; actual native Memory-column ascending/descending sorting checked. Final screenshot captured after descending sort, with clear values and physical-footprint labels.
+- Overview width resized from 1180 to 880 points: grid adapted from three to two columns with readable labels and scrolling. Native zoom exercised, then narrowing from the zoomed window restored width to 1180. Final height is 1046 points; original height was 830. Attempted height drags did not change it, so no 640-point-height test is claimed.
+- Final screenshots contain actual build-4 telemetry and native controls. Settled Overview measurement followed the UI tests at 881×830 points; matched earlier modes used 1180×830. Final normal Quit, no remaining collector, restored preferences and SQLite integrity recorded separately.
+
+VoiceOver audio, exact live menu percentage pixels, physical sleep/reboot, other Macs/OS versions and a fresh OS user remain unverified. Manual Open Pulse and Settings checks are recorded separately; fixed-canvas menu boundary tests pass.

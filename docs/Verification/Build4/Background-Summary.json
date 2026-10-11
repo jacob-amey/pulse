@@ -1,0 +1,14 @@
+{
+  "elapsedSeconds": 180.00425829202868,
+  "sampleCount": 19,
+  "meanCPUPercentOfOneCore": 0.05554824366309353,
+  "idleWakeupsPerSecond": 0.005555424129898398,
+  "interruptWakeupsPerSecond": 3.5332497466153816,
+  "diskWriteBytesPerSecond": 995873.3293363339,
+  "childCPUPercentOfOneCore": 0.01161135253038932,
+  "steadyResidentMiBMin": 271.640625,
+  "steadyResidentMiBMax": 272.96875,
+  "steadyFootprintMiBMin": 134.3448486328125,
+  "steadyFootprintMiBMax": 145.5635986328125,
+  "steadyFootprintGrowthMiB": -6.953125
+}

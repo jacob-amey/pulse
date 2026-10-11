@@ -1,0 +1,5 @@
+Filtering the log data using "subsystem == "com.pulse.monitor""
+Timestamp               Ty Process[PID:TID]
+2026-10-10 10:59:52.369 I  Pulse[9599:733d3d] [com.pulse.monitor:lifecycle] Monitoring stopped; history checkpointed
+2026-10-10 11:01:14.390 I  Pulse[13044:73fd85] [com.pulse.monitor:lifecycle] Pulse 1.0.0 build 4 monitoring started
+2026-10-10 11:27:03.660 I  Pulse[13044:73fd85] [com.pulse.monitor:lifecycle] Monitoring stopped; history checkpointed

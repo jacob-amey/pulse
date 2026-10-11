@@ -1,0 +1,126 @@
+{
+  "method": "Swift compiler dump-parse before/after formatting; excludes only source locations, source filename, AST pointer addresses and trailing-semicolon flags. Syntax-rewriting format rules disabled except semicolon removal. All literal values, declarations, operators and statement structures compared.",
+  "productionSyntaxUnchanged": true,
+  "formattingOnlyFiles": [
+    {
+      "file": "Package.swift",
+      "sameParsedSyntax": true,
+      "normalizedParseSHA256": "20668378861182211ed1ef34ac89214ce9467f7d127cceb751dc18f2340b6005"
+    },
+    {
+      "file": "Sources/Pulse/AccessibleHistory.swift",
+      "sameParsedSyntax": true,
+      "normalizedParseSHA256": "0441a7b7af25486d758733db8401470ef79e4cf993ab47113dae25ed99a46da7"
+    },
+    {
+      "file": "Sources/Pulse/CustomizationView.swift",
+      "sameParsedSyntax": true,
+      "normalizedParseSHA256": "798dc6df3450783c7ad6b027fd021bb19c585e931550c0bdd7e6a1400d84a9ee"
+    },
+    {
+      "file": "Sources/Pulse/Dashboard.swift",
+      "sameParsedSyntax": true,
+      "normalizedParseSHA256": "4c0b89dc4c3767db9978fa3e5842d5f88e65e0f56689d48e00e9f42718f668e4"
+    },
+    {
+      "file": "Sources/Pulse/MenuSummary.swift",
+      "sameParsedSyntax": true,
+      "normalizedParseSHA256": "cf13394cd73d1bf97a0f250744c5ae2648e5b1d8e2c8e2e45c24d9afb35a6836"
+    },
+    {
+      "file": "Sources/Pulse/PulseApp.swift",
+      "sameParsedSyntax": true,
+      "normalizedParseSHA256": "3c74d20fc30eaaa809237febaa0eed9d5874300337599008794c17c30ebc9852"
+    },
+    {
+      "file": "Sources/Pulse/SensorControls.swift",
+      "sameParsedSyntax": true,
+      "normalizedParseSHA256": "bcf6ac834aaf17b275a6c596b5e3c501348121e7a719edb72abc1eee3dd59f66"
+    },
+    {
+      "file": "Sources/Pulse/SettingsView.swift",
+      "sameParsedSyntax": true,
+      "normalizedParseSHA256": "57bbba5e7ccf2f248cd1604739d02ba942f129267b33becccffc2abf0e62f303"
+    },
+    {
+      "file": "Sources/Pulse/Store.swift",
+      "sameParsedSyntax": true,
+      "normalizedParseSHA256": "11b09f9fec9102d4a5a7a12aaa0fc599fe18c8bd9ddebc3d666eecd4a38eb309"
+    },
+    {
+      "file": "Sources/Pulse/Tables.swift",
+      "sameParsedSyntax": true,
+      "normalizedParseSHA256": "de1118f191bccea44c6dcac319559a188e065bf1bfa15b6c8a06ffb371af350d"
+    },
+    {
+      "file": "Sources/PulseCore/Capabilities.swift",
+      "sameParsedSyntax": true,
+      "normalizedParseSHA256": "49ec22bbed3be8692c184478d97033f8ece8077de16f947b9a43ffb07b12acb8"
+    },
+    {
+      "file": "Sources/PulseCore/Customization.swift",
+      "sameParsedSyntax": true,
+      "normalizedParseSHA256": "a5437813a5bfa4291cdcdea3acf8d6e5a723f836b942daa5b2569ba7ebf03e9c"
+    },
+    {
+      "file": "Sources/PulseCore/History.swift",
+      "sameParsedSyntax": true,
+      "normalizedParseSHA256": "2a00d30735bd1f4094b5302e40a20ef062f4a1aaca8103ad3dbca95ab8d47bff"
+    },
+    {
+      "file": "Sources/PulseCore/MetricDefinitions.swift",
+      "sameParsedSyntax": true,
+      "normalizedParseSHA256": "071d230abdde6e91f7b4e2dc5fad54ce061f1c510e19c3da645b4d8112b5fa7a"
+    },
+    {
+      "file": "Sources/PulseCore/Models.swift",
+      "sameParsedSyntax": true,
+      "normalizedParseSHA256": "3f96d96ab6bb478942b087eb06ea68915773e8dab83ae5bbf4e8bfb48599ef89"
+    },
+    {
+      "file": "Sources/PulseCore/ProcessInsights.swift",
+      "sameParsedSyntax": true,
+      "normalizedParseSHA256": "cbb801f70eef4a704563dce32ab7fffd4055c57e004ab78fe44b879a518f5dcd"
+    },
+    {
+      "file": "Sources/PulseCore/StorageTopology.swift",
+      "sameParsedSyntax": true,
+      "normalizedParseSHA256": "76cd045fface8f230254a9458df33b96afa79b8e2cc540482c1898971986ea83"
+    },
+    {
+      "file": "Sources/PulseCore/Telemetry.swift",
+      "sameParsedSyntax": true,
+      "normalizedParseSHA256": "8bb16dcd8f81f8b185b761131273895afab3782a205656b04e11d9f83f596cdd"
+    },
+    {
+      "file": "Sources/PulseProbe/main.swift",
+      "sameParsedSyntax": true,
+      "normalizedParseSHA256": "3c20f33b923b6d165d47ba8f24dadd2b15127a1afe4ba7d701fefe69fcf8a320"
+    },
+    {
+      "file": "Tests/PulseCoreTests/HardwareTests.swift",
+      "sameParsedSyntax": true,
+      "normalizedParseSHA256": "828abcfdc63e01242ac10a3ec5fae0b14eb04907990f8cb4be223444b35b827c"
+    },
+    {
+      "file": "Tests/PulseCoreTests/ImprovementTests.swift",
+      "sameParsedSyntax": true,
+      "normalizedParseSHA256": "fa2353ef4072a5610a58e86284ef960494c0e69a9c9483dbdc6323d3fc8a27ca"
+    },
+    {
+      "file": "Tests/PulseCoreTests/PulseTests.swift",
+      "sameParsedSyntax": true,
+      "normalizedParseSHA256": "39dd33700fca9f8843a1396a1b760e5d992732c2fc43729aafdd492dd08ee05c"
+    },
+    {
+      "file": "Tests/PulsePresentationTests/MenuLayoutTests.swift",
+      "sameParsedSyntax": true,
+      "normalizedParseSHA256": "7dc7eb1f5dedb783a1791b2894ff064ae423c4bfee4d5cc35332b38bb06c58a0"
+    }
+  ],
+  "testAssertionImprovement": {
+    "file": "Tests/PulsePresentationTests/AccessibleHistoryTests.swift",
+    "parsedSyntaxIntentionallyChanged": true,
+    "change": "Replace force unwraps/casts with XCTUnwrap assertions; test method throws so a missing descriptor records a test failure. Verified by fresh 34-test run."
+  }
+}

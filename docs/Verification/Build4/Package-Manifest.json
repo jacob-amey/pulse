@@ -1,0 +1,29 @@
+{
+  "bundleMetadata": {
+    "CFBundleExecutable": "Pulse",
+    "CFBundleIdentifier": "com.pulse.monitor",
+    "CFBundleName": "Pulse",
+    "CFBundleDisplayName": "Pulse",
+    "CFBundlePackageType": "APPL",
+    "CFBundleShortVersionString": "1.0.0",
+    "CFBundleVersion": "4",
+    "CFBundleIconFile": "Pulse.icns",
+    "LSMinimumSystemVersion": "14.0",
+    "NSPrincipalClass": "NSApplication",
+    "NSHighResolutionCapable": true,
+    "NSSupportsAutomaticTermination": false,
+    "NSHumanReadableCopyright": "\u00a9 2026 Pulse contributors. Third-party MIT notices included."
+  },
+  "bundleFileSHA256": {
+    "Contents/Info.plist": "400aba5881977a7c91661d3a5f0685fe9d294499aea0c2a9089a1d0ce67d1de4",
+    "Contents/PkgInfo": "82502191c9484b04d685374f9879a0066069c49b8acae7a04b01d38d07e8eca0",
+    "Contents/_CodeSignature/CodeResources": "c97bf9c46a4bf15be1cfefcf7fd691b9252ab19f30f67fd532998d6e39340c3f",
+    "Contents/MacOS/Pulse": "fea38362076657f9677ba3c3009d7d8a9db012086af89d28320de98648a91fd7",
+    "Contents/Resources/THIRD-PARTY-NOTICES.md": "867bd5a4519bccd52e1f59cd3ab7ccf02fa8bdff9e5e1b738566daac2201434b",
+    "Contents/Resources/Pulse.icns": "c68816c2051a83dc5afda5d48b829df05c84054b5fb0feee6cc44042a1380c4d"
+  },
+  "executableSHA256": "fea38362076657f9677ba3c3009d7d8a9db012086af89d28320de98648a91fd7",
+  "appDMGZipBundleFilesMatch": true,
+  "architectures": "x86_64 arm64",
+  "normalLaunch": "1 /private/tmp/Pulse-1.0.0-Build4-Verified/Pulse.app/Contents/MacOS/Pulse"
+}

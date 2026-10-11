@@ -1,0 +1,25 @@
+name: Bug report
+description: Report incorrect telemetry, an interaction problem, or a crash.
+body:
+  - type: markdown
+    attributes:
+      value: "Include reproducible observations. Do not include serial numbers, credentials, process arguments, or personal history."
+  - type: input
+    id: platform
+    attributes:
+      label: App and Mac versions
+      description: Pulse version/build, macOS version/build, and Mac model/chip.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps and affected reading
+      description: State the page/metric, steps, expected result, and actual result.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Supporting evidence
+      description: Optional screenshot or reference measurement. Review it for private information before sharing.

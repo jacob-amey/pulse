@@ -1,0 +1,215 @@
+{
+  "pid": 13044,
+  "durationTarget": 180,
+  "samples": [
+    {
+      "elapsed": 4.5797787606716156e-07,
+      "cpuSeconds": 0.715535368,
+      "residentMiB": 275.921875,
+      "footprintMiB": 147.9073257446289,
+      "childCPUSeconds": 0.036670557,
+      "diskReadBytes": 124809216,
+      "diskWriteBytes": 151957504,
+      "idleWakeups": 0,
+      "interruptWakeups": 1671
+    },
+    {
+      "elapsed": 10.005349416984245,
+      "cpuSeconds": 0.744442432,
+      "residentMiB": 275.96875,
+      "footprintMiB": 152.7667007446289,
+      "childCPUSeconds": 0.036670557,
+      "diskReadBytes": 124809216,
+      "diskWriteBytes": 151990272,
+      "idleWakeups": 0,
+      "interruptWakeups": 1796
+    },
+    {
+      "elapsed": 20.007517707999796,
+      "cpuSeconds": 0.7748785,
+      "residentMiB": 276.0,
+      "footprintMiB": 150.3917007446289,
+      "childCPUSeconds": 0.036670557,
+      "diskReadBytes": 124874752,
+      "diskWriteBytes": 171175936,
+      "idleWakeups": 0,
+      "interruptWakeups": 1926
+    },
+    {
+      "elapsed": 30.01373920799233,
+      "cpuSeconds": 0.804439544,
+      "residentMiB": 276.03125,
+      "footprintMiB": 152.9073257446289,
+      "childCPUSeconds": 0.036670557,
+      "diskReadBytes": 124874752,
+      "diskWriteBytes": 171208704,
+      "idleWakeups": 0,
+      "interruptWakeups": 2053
+    },
+    {
+      "elapsed": 40.02049550000811,
+      "cpuSeconds": 0.836287656,
+      "residentMiB": 276.0,
+      "footprintMiB": 147.8135757446289,
+      "childCPUSeconds": 0.036670557,
+      "diskReadBytes": 124891136,
+      "diskWriteBytes": 192016384,
+      "idleWakeups": 0,
+      "interruptWakeups": 2182
+    },
+    {
+      "elapsed": 50.02680958301062,
+      "cpuSeconds": 0.867786738,
+      "residentMiB": 276.03125,
+      "footprintMiB": 150.5010757446289,
+      "childCPUSeconds": 0.036670557,
+      "diskReadBytes": 124891136,
+      "diskWriteBytes": 192049152,
+      "idleWakeups": 0,
+      "interruptWakeups": 2301
+    },
+    {
+      "elapsed": 60.02872437500628,
+      "cpuSeconds": 0.896421182,
+      "residentMiB": 276.140625,
+      "footprintMiB": 148.1729507446289,
+      "childCPUSeconds": 0.04405266,
+      "diskReadBytes": 124923904,
+      "diskWriteBytes": 214716416,
+      "idleWakeups": 0,
+      "interruptWakeups": 2419
+    },
+    {
+      "elapsed": 70.03192104195477,
+      "cpuSeconds": 0.927451108,
+      "residentMiB": 276.140625,
+      "footprintMiB": 148.3292007446289,
+      "childCPUSeconds": 0.04405266,
+      "diskReadBytes": 124923904,
+      "diskWriteBytes": 214749184,
+      "idleWakeups": 0,
+      "interruptWakeups": 2535
+    },
+    {
+      "elapsed": 80.03526074998081,
+      "cpuSeconds": 0.959588086,
+      "residentMiB": 276.140625,
+      "footprintMiB": 148.0948257446289,
+      "childCPUSeconds": 0.04405266,
+      "diskReadBytes": 124973056,
+      "diskWriteBytes": 235048960,
+      "idleWakeups": 0,
+      "interruptWakeups": 2669
+    },
+    {
+      "elapsed": 90.04135849996237,
+      "cpuSeconds": 0.990023109,
+      "residentMiB": 276.140625,
+      "footprintMiB": 148.2354507446289,
+      "childCPUSeconds": 0.04405266,
+      "diskReadBytes": 124973056,
+      "diskWriteBytes": 235081728,
+      "idleWakeups": 0,
+      "interruptWakeups": 2793
+    },
+    {
+      "elapsed": 100.04835045797518,
+      "cpuSeconds": 1.022129005,
+      "residentMiB": 276.1875,
+      "footprintMiB": 147.9698257446289,
+      "childCPUSeconds": 0.04405266,
+      "diskReadBytes": 125005824,
+      "diskWriteBytes": 258248704,
+      "idleWakeups": 0,
+      "interruptWakeups": 2915
+    },
+    {
+      "elapsed": 110.05323008296546,
+      "cpuSeconds": 1.051552046,
+      "residentMiB": 273.03125,
+      "footprintMiB": 147.9385757446289,
+      "childCPUSeconds": 0.04405266,
+      "diskReadBytes": 125005824,
+      "diskWriteBytes": 258281472,
+      "idleWakeups": 0,
+      "interruptWakeups": 3036
+    },
+    {
+      "elapsed": 120.06027037499007,
+      "cpuSeconds": 1.080053787,
+      "residentMiB": 273.046875,
+      "footprintMiB": 151.0323257446289,
+      "childCPUSeconds": 0.051443085,
+      "diskReadBytes": 125042688,
+      "diskWriteBytes": 282406912,
+      "idleWakeups": 0,
+      "interruptWakeups": 3158
+    },
+    {
+      "elapsed": 130.06740037497366,
+      "cpuSeconds": 1.110580201,
+      "residentMiB": 273.015625,
+      "footprintMiB": 148.4854507446289,
+      "childCPUSeconds": 0.051443085,
+      "diskReadBytes": 125042688,
+      "diskWriteBytes": 282439680,
+      "idleWakeups": 0,
+      "interruptWakeups": 3280
+    },
+    {
+      "elapsed": 140.0733045419911,
+      "cpuSeconds": 1.142585403,
+      "residentMiB": 273.0,
+      "footprintMiB": 151.2823257446289,
+      "childCPUSeconds": 0.051443085,
+      "diskReadBytes": 125059072,
+      "diskWriteBytes": 302821376,
+      "idleWakeups": 0,
+      "interruptWakeups": 3409
+    },
+    {
+      "elapsed": 150.07757758296793,
+      "cpuSeconds": 1.173106603,
+      "residentMiB": 273.015625,
+      "footprintMiB": 153.2042007446289,
+      "childCPUSeconds": 0.051443085,
+      "diskReadBytes": 125059072,
+      "diskWriteBytes": 302854144,
+      "idleWakeups": 0,
+      "interruptWakeups": 3546
+    },
+    {
+      "elapsed": 160.0819187919842,
+      "cpuSeconds": 1.204116521,
+      "residentMiB": 273.0,
+      "footprintMiB": 148.3604507446289,
+      "childCPUSeconds": 0.051443085,
+      "diskReadBytes": 125059072,
+      "diskWriteBytes": 302854144,
+      "idleWakeups": 0,
+      "interruptWakeups": 3670
+    },
+    {
+      "elapsed": 170.08562387496931,
+      "cpuSeconds": 1.236883562,
+      "residentMiB": 273.0,
+      "footprintMiB": 148.8448257446289,
+      "childCPUSeconds": 0.051443085,
+      "diskReadBytes": 125095936,
+      "diskWriteBytes": 324628480,
+      "idleWakeups": 0,
+      "interruptWakeups": 3812
+    },
+    {
+      "elapsed": 180.00225979200331,
+      "cpuSeconds": 1.271950869,
+      "residentMiB": 277.0,
+      "footprintMiB": 152.5635757446289,
+      "childCPUSeconds": 0.058945683,
+      "diskReadBytes": 125739008,
+      "diskWriteBytes": 376504320,
+      "idleWakeups": 0,
+      "interruptWakeups": 3929
+    }
+  ]
+}
