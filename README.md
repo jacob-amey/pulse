@@ -8,10 +8,11 @@ your Mac and needs no runtime developer tools, Homebrew packages or internet.
 
 ## Version 1.0.0 · build 4
 
-**Current binaries are an ad-hoc-signed local preview, not Developer ID signed or
-notarized.** Local release checks passed on the test Mac. A downloaded copy may
-be blocked by Gatekeeper. Developer ID signing, notarization and broader runtime
-testing are still required for ordinary distribution to other Macs.
+[View the dashboard](docs/screenshots/Overview-Light.jpg) · [How history is stored](Sources/PulseCore/History.swift) · [Test evidence](docs/Test-Results.md)
+
+Pulse is a native macOS monitor that keeps readings on the Mac. A shared collector feeds the window and menu bar. The history store serializes writes to SQLite, and unavailable measurements carry an explanation.
+
+**Preview status.** The [v1.0.0 downloads](https://github.com/jacob-amey/pulse/releases/tag/v1.0.0) are ad-hoc signed. Gatekeeper may block them. To review from source with a compatible macOS SDK, run `swift test` and `swift build -c release`. See [toolchain and hardware limits](docs/Development.md).
 
 Minimum deployment: macOS 14. Universal arm64/x86_64 compilation completed.
 Runtime tested: Mac14,5, Apple M2 Max, 32 GiB RAM, macOS 27.0.1 (26A434).
